@@ -1,0 +1,620 @@
+ /* ==========================================
+   General
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f8fc;
+    color:#333;
+    line-height:1.6;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul,
+ol{
+    list-style:none;
+}
+
+/* ==========================================
+   Header
+========================================== */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 60px;
+
+    background:#ffffff;
+
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+}
+
+header h1{
+
+    color:#0d6efd;
+
+    font-size:30px;
+
+}
+
+/* ==========================================
+   Navigation
+========================================== */
+
+nav{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+nav a{
+
+    color:#333;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:#0d6efd;
+
+}
+
+/* ==========================================
+   Hero Section
+========================================== */
+
+.hero{
+
+    min-height:85vh;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:50px;
+
+    padding:70px 60px;
+
+}
+
+.hero-content{
+
+    flex:1;
+
+}
+
+.hero-content h2{
+
+    font-size:48px;
+
+    color:#0d6efd;
+
+    margin-bottom:20px;
+
+}
+
+.hero-content p{
+
+    font-size:20px;
+
+    margin-bottom:30px;
+
+}
+
+.hero-image{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.hero-image img{
+
+    width:420px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    transition:.4s;
+
+}
+
+.hero-image img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ==========================================
+   Buttons
+========================================== */
+
+.btn{
+
+    display:inline-block;
+
+    background:#0d6efd;
+
+    color:white;
+
+    padding:14px 28px;
+
+    border-radius:50px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#084298;
+
+    transform:translateY(-3px);
+
+}
+/* ==========================================
+   Sections
+========================================== */
+
+section{
+
+    padding:80px 60px;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    color:#0d6efd;
+
+    font-size:36px;
+
+    margin-bottom:40px;
+
+}
+
+/* ==========================================
+   About
+========================================== */
+
+#about p{
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+
+    font-size:18px;
+
+    line-height:1.9;
+
+}
+
+/* ==========================================
+   Roadmap
+========================================== */
+
+.roadmap-list{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+}
+
+/* ==========================================
+   Courses
+========================================== */
+
+.course-count{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+.course-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+
+    gap:30px;
+
+}
+
+/* ==========================================
+   Course Card
+========================================== */
+
+.course-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.10);
+
+    transition:.4s;
+
+}
+
+.course-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 12px 28px rgba(0,0,0,.18);
+
+}
+
+.course-card h3{
+
+    color:#0d6efd;
+
+    margin-bottom:15px;
+
+}
+
+.course-card p{
+
+    margin-bottom:15px;
+
+    line-height:1.7;
+
+}
+
+.status{
+
+    display:inline-block;
+
+    margin-top:10px;
+
+    color:#198754;
+
+    font-weight:bold;
+
+}
+
+/* ==========================================
+   Details
+========================================== */
+
+details{
+
+    margin-top:15px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    padding:10px;
+
+    background:#fafafa;
+
+}
+
+summary{
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    color:#0d6efd;
+
+}
+
+/* ==========================================
+   Sign Up
+========================================== */
+
+#signup-form{
+
+    max-width:500px;
+
+    margin:auto;
+
+}
+
+fieldset{
+
+    border:2px solid #0d6efd;
+
+    border-radius:15px;
+
+    padding:25px;
+
+}
+
+legend{
+
+    color:#0d6efd;
+
+    font-weight:bold;
+
+    padding:0 10px;
+
+}
+
+label{
+
+    display:block;
+
+    margin-top:15px;
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+
+}
+
+button{
+
+    width:100%;
+
+}
+
+/* ==========================================
+   Contact
+========================================== */
+
+#contact{
+
+    text-align:center;
+
+}
+
+#contact p{
+
+    margin:12px 0;
+
+    font-size:18px;
+
+}
+
+/* ==========================================
+   Footer
+========================================== */
+
+footer{
+
+    background:#0d6efd;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+footer p{
+
+    margin:0;
+
+}
+/* ==========================================
+   Responsive Design
+========================================== */
+
+@media (max-width:992px){
+
+    header{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        padding:20px;
+
+    }
+
+    nav{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+    .hero{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        padding:60px 30px;
+
+    }
+
+    .hero-content h2{
+
+        font-size:38px;
+
+    }
+
+    .hero-image img{
+
+        width:320px;
+
+    }
+
+    section{
+
+        padding:60px 30px;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    header h1{
+
+        font-size:24px;
+
+    }
+
+    nav{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:12px;
+
+    }
+
+    .hero{
+
+        min-height:auto;
+
+    }
+
+    .hero-content h2{
+
+        font-size:32px;
+
+    }
+
+    .hero-content p{
+
+        font-size:18px;
+
+    }
+
+    .roadmap-list{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .course-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .course-card{
+
+        width:100%;
+
+    }
+
+    fieldset{
+
+        padding:20px;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    header{
+
+        padding:15px;
+
+    }
+
+    section{
+
+        padding:40px 20px;
+
+    }
+
+    .hero-content h2{
+
+        font-size:28px;
+
+    }
+
+    .hero-content p{
+
+        font-size:16px;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .hero-image img{
+
+        width:100%;
+
+    }
+
+    footer{
+
+        font-size:14px;
+
+    }
+
+}

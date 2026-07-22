@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LaunchPad Live</title>
+
+    <<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <h1>LaunchPad Live</h1>
+
+        <nav>
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#roadmap">Roadmap</a>
+            <a href="#courses">Courses</a>
+            <a href="#signup">Sign Up</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <h2>Learn New Skills Online</h2>
+
+                <p>
+                    Start your programming journey with our professional online courses.
+                </p>
+
+                <a href="#courses" class="btn">
+                    Get Started
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+              <img src="hero.jpg" alt="Online Learning">
+            </div>
+
+        </section>
+
+        <!-- ================= ABOUT ================= -->
+
+        <section id="about">
+
+            <h2>About Us</h2>
+
+            <p>
+
+                LaunchPad Live is an online learning platform that helps students
+                develop programming skills through practical courses and real projects.
+
+            </p>
+
+        </section>
+
+        <!-- ================= ROADMAP ================= -->
+
+        <section id="roadmap">
+
+            <h2>Learning Roadmap</h2>
+
+            <ol class="roadmap-list">
+
+                <li>
+
+                    <article class="course-card">
+
+                        <h3>Step 1</h3>
+
+                        <p>
+                            Learn HTML Fundamentals.
+                        </p>
+
+                    </article>
+
+                </li>
+
+                <li>
+
+                    <article class="course-card">
+
+                        <h3>Step 2</h3>
+
+                        <p>
+                            Master CSS Styling.
+                        </p>
+
+                    </article>
+
+                </li>
+
+                <li>
+
+                    <article class="course-card">
+
+                        <h3>Step 3</h3>
+
+                        <p>
+                            Learn JavaScript Basics.
+                        </p>
+
+                    </article>
+
+                </li>
+
+                <li>
+
+                    <article class="course-card">
+
+                        <h3>Step 4</h3>
+
+                        <p>
+                            Build Responsive Projects.
+                        </p>
+
+                    </article>
+
+                </li>
+
+            </ol>
+
+        </section><!-- ================= COURSES ================= -->
+
+        <section id="courses">
+
+            <h2>Our Courses</h2>
+
+            <p class="course-count">
+
+                Available Courses:
+                <span id="courseCount"></span>
+
+            </p>
+
+            <div class="course-container">
+
+                <article class="course-card">
+
+                    <h3>Web Development</h3>
+
+                    <p>
+                        HTML, CSS and JavaScript from beginner to advanced.
+                    </p>
+
+                    <p class="days-left">
+
+                        <strong>Course Availability</strong>
+
+                    </p>
+
+                    <details>
+
+                        <summary>Days Left</summary>
+
+                        <p>
+                            Registration closes in 15 days.
+                        </p>
+
+                    </details>
+
+                    <span class="status">
+                        Loading...
+                    </span>
+
+                </article>
+
+                <article class="course-card">
+
+                    <h3>Python Programming</h3>
+
+                    <p>
+                        Learn Python through practical applications.
+                    </p>
+
+                    <details>
+
+                        <summary>Days Left</summary>
+
+                        <p>
+                            Registration closes in 10 days.
+                        </p>
+
+                    </details>
+
+                    <span class="status">
+                        Loading...
+                    </span>
+
+                </article>
+
+                <article class="course-card">
+
+                    <h3>Graphic Design</h3>
+
+                    <p>
+                        Learn Photoshop and Illustrator professionally.
+                    </p>
+
+                    <details>
+
+                        <summary>Days Left</summary>
+
+                        <p>
+                            Registration closes in 20 days.
+                        </p>
+
+                    </details>
+
+                    <span class="status">
+                        Loading...
+                    </span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ================= SIGN UP ================= -->
+
+        <section id="signup">
+
+            <h2>Sign Up</h2>
+
+            <form id="signup-form">
+
+                <fieldset>
+
+                    <legend>Registration Form</legend>
+
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your full name"
+                        required>
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
+
+                    <button
+                        type="submit"
+                        class="btn">
+
+                        Register
+
+                    </button>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+        <!-- ================= FAQ ================= -->
+
+        <section id="faq">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <details>
+
+                <summary>What courses do you provide?</summary>
+
+                <p>
+                    We offer courses in Web Development, Python Programming, and Graphic Design.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>Are the courses online?</summary>
+
+                <p>
+                    Yes. All our courses are available online and can be accessed anytime.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>Do I receive a certificate?</summary>
+
+                <p>
+                    Yes. A certificate is provided after successfully completing each course.
+                </p>
+
+            </details>
+
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+
+        <section id="contact">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                Email: info@launchpadlive.com
+            </p>
+
+            <p>
+                Phone: +20 100 000 0000
+            </p>
+
+            <p>
+                Address: Cairo, Egypt
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 LaunchPad Live. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
